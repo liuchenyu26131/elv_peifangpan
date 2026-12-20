@@ -14,7 +14,8 @@
 | 原提交历史 | 未复制；新仓库从独立根提交开始 |
 | 数据快照 | 387 个跟踪文件，Git tree 与原提交一致 |
 | 购物链接 | 尚未修改，`data/shop.json` 仍是原商城链接 |
-| 站点壳页 | `index.html`、`i.html` 不入库，后续在新静态网址单独部署 |
+| 链接迁移准备 | 源文件与映射表已迁入 `sources/`；68 个旧链接有候选，1 个待确认 |
+| 站点壳页 | 本地 `index.html` 已指向新仓库；不入库，后续在新静态网址单独部署 |
 
 ## 目录结构
 
@@ -30,12 +31,20 @@ elv_peifangpan/
 ├─ build_science.py
 ├─ build_shop_data.py
 ├─ case_product_map.json
+├─ sources/
+│  ├─ 商城产品购买链接_标准版.csv
+│  ├─ 产品主表.csv
+│  ├─ 产品使用卡_商城商品对照表.md
+│  ├─ 新商城商品链接映射表.csv
+│  └─ 链接迁移核对说明.md
 ├─ tools/
-│  └─ fetch_elv_shop.py      刷新当前代理小店商品清单
+│  ├─ fetch_elv_shop.py      刷新当前代理小店商品清单
+│  └─ build_shop_link_mapping.py
+├─ index.html                本地静态壳页，不入库
 └─ 黄玊宁小店_商品清单_2026-12-20.md
 ```
 
-站点壳页 `index.html`、`i.html` 不在 Git 仓库中。它们是本地静态托管文件，后续只在新站壳页中修改 `REPO` 和 `BUILD_SHA`。
+站点壳页 `index.html` 不在 Git 仓库中，只保留在新项目本地并用于新静态网址部署。它已经指向 `elv_peifangpan`，数据更新并产生新提交后需要同步更新 `BUILD_SHA`。
 
 ## 链接数据
 
@@ -44,12 +53,20 @@ elv_peifangpan/
 购物链接的维护流程应保持为：
 
 ```text
-商城产品购买链接_标准版.csv
+sources/商城产品购买链接_标准版.csv
   -> build_shop_data.py
   -> data/shop.json
 ```
 
-当前仓库只复制了原 GitHub 仓库中的文件。`商城产品购买链接_标准版.csv`、产品主表及内部部署手册仍在原运营工作区，后续修改购物链接时再显式同步到新项目。
+`build_shop_data.py` 已改为只读取项目内 `sources/` 源文件。生成器已测试通过，生成的产品内容和现有 `data/shop.json` 完全一致。
+
+`新商城商品链接映射表.csv` 按旧商城 69 个唯一购物链接生成。当前 68 个有候选新商品，其中大部分来自规范化后的商品名精确匹配；候选仍需在正式写入标准 CSV 前按 SKU、规格和价格复核。牛磺熊去氧胆酸旧链接暂无新商城候选，不能自动替换。
+
+需要刷新映射表时运行：
+
+```powershell
+python tools\build_shop_link_mapping.py
+```
 
 ## 商品清单
 

@@ -4,9 +4,9 @@
 清洗商城商品对照表，保留规格、价格、状态和全部 SKU。
 
 数据流：
-  产品使用卡_商城商品对照表.md
-    -> 商城产品购买链接_标准版.csv（一 SKU 一行，人工可维护）
-    -> 上线站点/data/shop.json（网页运行时数据）
+  sources/产品使用卡_商城商品对照表.md
+    -> sources/商城产品购买链接_标准版.csv（一 SKU 一行，人工可维护）
+    -> data/shop.json（网页运行时数据）
 """
 
 import argparse
@@ -17,10 +17,10 @@ from datetime import datetime
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-ROOT = HERE.parent
-SOURCE_MD = ROOT / "产品使用卡_商城商品对照表.md"
-PRODUCT_MAIN = ROOT / "产品主表.csv"
-STANDARD_CSV = ROOT / "商城产品购买链接_标准版.csv"
+SOURCE_DIR = HERE / "sources"
+SOURCE_MD = SOURCE_DIR / "产品使用卡_商城商品对照表.md"
+PRODUCT_MAIN = SOURCE_DIR / "产品主表.csv"
+STANDARD_CSV = SOURCE_DIR / "商城产品购买链接_标准版.csv"
 SHOP_JSON = HERE / "data" / "shop.json"
 SECTION = "## 对照表（按产品编号）"
 FIELDS = [
