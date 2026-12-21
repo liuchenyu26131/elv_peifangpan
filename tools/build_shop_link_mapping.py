@@ -52,6 +52,13 @@ RETIRED_LINKS = {
     }
 }
 
+POST_MIGRATION_AUDIT = {
+    "9288995": {
+        "迁移状态": "迁移后清空：规格不一致",
+        "核对备注": "旧页对应P065甘氨酸镁原料粉；新商品99的规格口径与该资料不一致（镁含量更低），P065购买链接已清空，产品卡与案例保留",
+    }
+}
+
 
 def normalize(value: str) -> str:
     value = unicodedata.normalize("NFKC", value or "").lower()
@@ -188,6 +195,10 @@ def main() -> None:
         row for row in rows if row["旧商品ID"] not in existing_ids
     )
     rows = merged_rows
+    for row in rows:
+        audit = POST_MIGRATION_AUDIT.get(row["旧商品ID"])
+        if audit:
+            row.update(audit)
     used_new_ids = {
         int(row["候选新商品ID"])
         for row in rows
