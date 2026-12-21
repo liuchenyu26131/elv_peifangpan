@@ -40,6 +40,18 @@ SPECIAL_CANDIDATES = {
     }
 }
 
+# 旧链接已从运行数据中清除，但映射表仍需保留这条下架审计记录。
+RETIRED_LINKS = {
+    "https://huangsuning.yuanchu.cloud/goods/14": {
+        "old_id": "14",
+        "url": "https://huangsuning.yuanchu.cloud/goods/14",
+        "product_ids": ["P104", "P105"],
+        "mall_names": ["牛磺熊去氧胆酸"],
+        "status": "已下架，链接已清空",
+        "note": "旧商城已下架，旧链接已清空；产品卡与案例保留；新商城当前未见对应商品",
+    }
+}
+
 
 def normalize(value: str) -> str:
     value = unicodedata.normalize("NFKC", value or "").lower()
@@ -84,6 +96,8 @@ def collect_old_links(old_products: dict) -> dict[str, dict]:
         mall_name = str(product.get("mallName") or "").strip()
         if mall_name and mall_name not in entry["mall_names"]:
             entry["mall_names"].append(mall_name)
+    for url, retired in RETIRED_LINKS.items():
+        links.setdefault(url, retired)
     return links
 
 
@@ -114,7 +128,13 @@ def main() -> None:
 
         new_product = exact_hits[0] if len(exact_hits) == 1 else None
         special = SPECIAL_CANDIDATES.get(entry["old_id"])
-        if special:
+        retired = RETIRED_LINKS.get(entry["url"])
+        if retired:
+            new_product = None
+            match = "旧商品已下架"
+            status = retired["status"]
+            note = retired["note"]
+        elif special:
             new_product = next(
                 product
                 for product in new_products
@@ -154,6 +174,25 @@ def main() -> None:
                 "核对备注": note,
             }
         )
+
+    existing_rows = []
+    if OUTPUT.exists():
+        with OUTPUT.open(encoding="utf-8-sig", newline="") as handle:
+            existing_rows = list(csv.DictReader(handle))
+    generated_by_id = {row["旧商品ID"]: row for row in rows}
+    existing_ids = {row["旧商品ID"] for row in existing_rows}
+    merged_rows = [
+        generated_by_id.get(row["旧商品ID"], row) for row in existing_rows
+    ]
+    merged_rows.extend(
+        row for row in rows if row["旧商品ID"] not in existing_ids
+    )
+    rows = merged_rows
+    used_new_ids = {
+        int(row["候选新商品ID"])
+        for row in rows
+        if row["候选新商品ID"]
+    }
 
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     with OUTPUT.open("w", encoding="utf-8-sig", newline="") as handle:
