@@ -1,0 +1,125 @@
+﻿产品ID,产品名称,商城商品名,商城规格,单价,旧购买链接,新购买链接,旧商品ID,新商品ID,关联产品ID,映射状态
+P001,鲍林粉·维生素营养强化剂原料套餐 A版,维生素营养强化剂原料套餐,a版小条装1kg,380.00,https://huangsuning.yuanchu.cloud/goods/69,https://elv.wang/pages/product/detail?id=35&shopid=35IZ,69,35,P001、P002,名称匹配，待SKU复核
+P001,鲍林粉·维生素营养强化剂原料套餐 A版,维生素营养强化剂原料套餐,a版小条装2kg,600.00,https://huangsuning.yuanchu.cloud/goods/69,https://elv.wang/pages/product/detail?id=35&shopid=35IZ,69,35,P001、P002,名称匹配，待SKU复核
+P001,鲍林粉·维生素营养强化剂原料套餐 A版,维生素营养强化剂原料套餐,a版无青柠甜菊糖苷散装版一袋 〔按卡补：商城未标克重；卡 P001 基准 20g/包〕,150.00,https://huangsuning.yuanchu.cloud/goods/69,https://elv.wang/pages/product/detail?id=35&shopid=35IZ,69,35,P001、P002,名称匹配，待SKU复核
+P002,鲍林粉·维生素营养强化剂原料套餐 B版,维生素营养强化剂原料套餐,b版小条装2kg,600.00,https://huangsuning.yuanchu.cloud/goods/69,https://elv.wang/pages/product/detail?id=35&shopid=35IZ,69,35,P001、P002,名称匹配，待SKU复核
+P002,鲍林粉·维生素营养强化剂原料套餐 B版,维生素营养强化剂原料套餐,b版小条装1kg,380.00,https://huangsuning.yuanchu.cloud/goods/69,https://elv.wang/pages/product/detail?id=35&shopid=35IZ,69,35,P001、P002,名称匹配，待SKU复核
+P003,活性B族全套原料粉 A版（含烟酰胺）,活性B族全套原料10种高品质B族混合原料,A版含烟酰胺不含烟酸 〔按卡补：100g/袋（使用卡 P003）〕,160.00,https://huangsuning.yuanchu.cloud/goods/19,https://elv.wang/pages/product/detail?id=31&shopid=35IZ,19,31,P003、P004、P040,名称匹配，待SKU复核
+P004,活性B族全套原料粉 B版（含烟酸）,活性B族全套原料10种高品质B族混合原料,B版含烟酸 〔按卡补：100g/袋（使用卡 P004）〕,160.00,https://huangsuning.yuanchu.cloud/goods/19,https://elv.wang/pages/product/detail?id=31&shopid=35IZ,19,31,P003、P004、P040,名称匹配，待SKU复核
+P005,活性B族胶囊（旧版·含烟酸）,基础全营养素定制粉,活性B族全套原料代灌胶囊(含烟酸) 0.43g/粒x60粒/瓶x1瓶,65.00,https://huangsuning.yuanchu.cloud/goods/156,https://elv.wang/pages/product/detail?id=30&shopid=35IZ,156,30,P005、P108、P109、P111、P128、P129,名称匹配，待SKU复核
+P009,复合定制胶原蛋白肽,复合定制胶原蛋白肽400g,400克散装,200.00,https://huangsuning.yuanchu.cloud/goods/62,https://elv.wang/pages/product/detail?id=32&shopid=35IZ,62,32,P009,名称匹配，待SKU复核
+P009,复合定制胶原蛋白肽,复合定制胶原蛋白肽400g,300克小条装10克*30条,175.00,https://huangsuning.yuanchu.cloud/goods/62,https://elv.wang/pages/product/detail?id=32&shopid=35IZ,62,32,P009,名称匹配，待SKU复核
+P010,定制抗衰组合营养素·原料粉,定制抗衰组合营养素,50g 粉,299.00,https://huangsuning.yuanchu.cloud/goods/72,https://elv.wang/pages/product/detail?id=36&shopid=35IZ,72,36,P010、P011,名称匹配，待SKU复核
+P011,定制抗衰组合营养素·胶囊,定制抗衰组合营养素,100 粒粒子,320.00,https://huangsuning.yuanchu.cloud/goods/72,https://elv.wang/pages/product/detail?id=36&shopid=35IZ,72,36,P010、P011,名称匹配，待SKU复核
+P012,复合氮泵氨基酸·粉剂,复合氮泵氨基酸,500g一袋散装粉末,100.00,https://huangsuning.yuanchu.cloud/goods/33,https://elv.wang/pages/product/detail?id=38&shopid=35IZ,33,38,P012、P013,名称匹配，待SKU复核
+P013,复合氮泵氨基酸·胶囊,复合氮泵氨基酸,260粒一瓶,78.00,https://huangsuning.yuanchu.cloud/goods/33,https://elv.wang/pages/product/detail?id=38&shopid=35IZ,33,38,P012、P013,名称匹配，待SKU复核
+P015,四合一油,三合一油四合一油,四合一(柠檬味) 〔按卡补：180g/瓶（使用卡 P015）〕,205.00,https://huangsuning.yuanchu.cloud/goods/68,https://elv.wang/pages/product/detail?id=40&shopid=35IZ,68,40,P015、P016、P017、P126,名称匹配，待SKU复核
+P016,三合一油180g（原味）,三合一油四合一油,三合一 〔按卡补：180g/瓶（使用卡 P016）〕,199.00,https://huangsuning.yuanchu.cloud/goods/68,https://elv.wang/pages/product/detail?id=40&shopid=35IZ,68,40,P015、P016、P017、P126,名称匹配，待SKU复核
+P017,三合一油180g（柠檬味·无藻油）,三合一油四合一油,三合一(柠檬味无藻油) 〔按卡补：180g/瓶（使用卡 P017）〕,168.00,https://huangsuning.yuanchu.cloud/goods/68,https://elv.wang/pages/product/detail?id=40&shopid=35IZ,68,40,P015、P016、P017、P126,名称匹配，待SKU复核
+P018,甜梦静息定制强化营养素 A版（睡眠粉）,甜梦静息定制强化营养素,A版粉不含褪黑素 〔按卡补：200g/袋（使用卡 P018）〕,100.00,https://huangsuning.yuanchu.cloud/goods/34,https://elv.wang/pages/product/detail?id=41&shopid=35IZ,34,41,P018、P019、P035、P036、P048,名称匹配，待SKU复核
+P019,甜梦静息定制强化营养素 B版（睡眠粉）,甜梦静息定制强化营养素,b版粉含褪黑素 〔按卡补：200g/袋（使用卡 P019）〕,100.00,https://huangsuning.yuanchu.cloud/goods/34,https://elv.wang/pages/product/detail?id=41&shopid=35IZ,34,41,P018、P019、P035、P036、P048,名称匹配，待SKU复核
+P020,EAA必需氨基酸·小青柠酸甜条装,eaa必须氨基酸,小条装15克*30条450g(小青柠酸甜感),120.00,https://huangsuning.yuanchu.cloud/goods/39,https://elv.wang/pages/product/detail?id=43&shopid=35IZ,39,43,P020、P034,名称匹配，待SKU复核
+P021,Ca-AKG 双(α-酮戊二酸氢)钙胶囊,AKG钙代灌胶囊AKG粉剂,AKG钙代灌胶囊 0.6g/粒 x 100粒/瓶 x1瓶,60.00,https://huangsuning.yuanchu.cloud/goods/160,https://elv.wang/pages/product/detail?id=49&shopid=35IZ,160,49,P021、P033,名称匹配，待SKU复核
+P022,DK粉（维生素D3+K2）,维生素D3K2,180克5*36条小条粉末,200.00,https://huangsuning.yuanchu.cloud/goods/17,https://elv.wang/pages/product/detail?id=42&shopid=35IZ,17,42,P022、P023、P024、P025,名称匹配，待SKU复核
+P023,DK胶囊 5000IU,维生素D3K2,每粒五千单位代灌胶囊120粒,80.00,https://huangsuning.yuanchu.cloud/goods/17,https://elv.wang/pages/product/detail?id=42&shopid=35IZ,17,42,P022、P023、P024、P025,名称匹配，待SKU复核
+P024,DK胶囊 16000IU,维生素D3K2,每粒1.6万单位代灌胶囊60粒,45.00,https://huangsuning.yuanchu.cloud/goods/17,https://elv.wang/pages/product/detail?id=42&shopid=35IZ,17,42,P022、P023、P024、P025,名称匹配，待SKU复核
+P025,复合ADK定制胶囊（维生素A+D3+K2+甘氨酸镁）,维生素D3K2,复合ADK定制胶囊100粒,89.00,https://huangsuning.yuanchu.cloud/goods/17,https://elv.wang/pages/product/detail?id=42&shopid=35IZ,17,42,P022、P023、P024、P025,名称匹配，待SKU复核
+P026,维生素A视黄醇·代灌胶囊,维生素a视黄醇原料 每克32万单位,120 粒每瓶每粒 14 万单位,90.00,https://huangsuning.yuanchu.cloud/goods/63,https://elv.wang/pages/product/detail?id=34&shopid=35IZ,63,34,P026、P027,名称匹配，待SKU复核
+P027,维生素A视黄醇·纯粉剂,维生素a视黄醇原料 每克32万单位,10克,15.00,https://huangsuning.yuanchu.cloud/goods/63,https://elv.wang/pages/product/detail?id=34&shopid=35IZ,63,34,P026、P027,名称匹配，待SKU复核
+P027,维生素A视黄醇·纯粉剂,维生素a视黄醇原料 每克32万单位,100克,50.00,https://huangsuning.yuanchu.cloud/goods/63,https://elv.wang/pages/product/detail?id=34&shopid=35IZ,63,34,P026、P027,名称匹配，待SKU复核
+P033,α-酮戊二酸 99% AKG 纯粉（游离酸型）,AKG钙代灌胶囊AKG粉剂,α-酮戊二酸99%AKG 100g/袋 x1袋,60.00,https://huangsuning.yuanchu.cloud/goods/160,https://elv.wang/pages/product/detail?id=49&shopid=35IZ,160,49,P021、P033,名称匹配，待SKU复核
+P034,EAA必需氨基酸·原味苦散装（含蛋氨酸·纯原料粉）,eaa必须氨基酸,纯原料粉(苦味)500g散装,100.00,https://huangsuning.yuanchu.cloud/goods/39,https://elv.wang/pages/product/detail?id=43&shopid=35IZ,39,43,P020、P034,名称匹配，待SKU复核
+P035,甜梦静息定制强化营养素 A版（代灌胶囊）,甜梦静息定制强化营养素,a 版胶囊 100 粒,40.00,https://huangsuning.yuanchu.cloud/goods/34,https://elv.wang/pages/product/detail?id=41&shopid=35IZ,34,41,P018、P019、P035、P036、P048,名称匹配，待SKU复核
+P036,甜梦静息定制强化营养素 B版（代灌胶囊）,甜梦静息定制强化营养素,b 版胶囊 100 粒,40.00,https://huangsuning.yuanchu.cloud/goods/34,https://elv.wang/pages/product/detail?id=41&shopid=35IZ,34,41,P018、P019、P035、P036、P048,名称匹配，待SKU复核
+P040,酒石酸胆碱原料粉,活性B族全套原料10种高品质B族混合原料,酒石酸胆碱 〔按卡补：50g/袋（使用卡 P040）〕,25.00,https://huangsuning.yuanchu.cloud/goods/19,https://elv.wang/pages/product/detail?id=31&shopid=35IZ,19,31,P003、P004、P040,名称匹配，待SKU复核
+P041,电解质矿物质原料 A版原味散装（无左旋肉碱、无调味剂）,电解质矿物质原料套餐,a版散装原味无左旋500g,90.00,https://huangsuning.yuanchu.cloud/goods/28,https://elv.wang/pages/product/detail?id=37&shopid=35IZ,28,37,P041、P042、P043,名称匹配，待SKU复核
+P042,电解质矿物质原料 A版（青柠小条装，不含左旋肉碱）,电解质矿物质原料套餐,a版小条装青柠15*30 条,98.00,https://huangsuning.yuanchu.cloud/goods/28,https://elv.wang/pages/product/detail?id=37&shopid=35IZ,28,37,P041、P042、P043,名称匹配，待SKU复核
+P043,电解质矿物质原料 B版（青柠小条装，含左旋肉碱）,电解质矿物质原料套餐,b版 15 克小条 450g 青柠,98.00,https://huangsuning.yuanchu.cloud/goods/28,https://elv.wang/pages/product/detail?id=37&shopid=35IZ,28,37,P041、P042、P043,名称匹配，待SKU复核
+P044,复合定制VC泡腾电解质营养素 A版（甜味，含甜菊糖苷RM）,复合定制vc泡腾电解质营养素,10克小条便携30条一袋,60.00,https://huangsuning.yuanchu.cloud/goods/31,https://elv.wang/pages/product/detail?id=29&shopid=35IZ,31,29,P044、P045,名称匹配，待SKU复核
+P045,复合定制VC泡腾电解质营养素 B版（无代糖无甜味）,复合定制vc泡腾电解质营养素,B版10g*30小条装(无代糖无甜味),60.00,https://huangsuning.yuanchu.cloud/goods/31,https://elv.wang/pages/product/detail?id=29&shopid=35IZ,31,29,P044、P045,名称匹配，待SKU复核
+P046,九合一复合定制强化营养油（原味）,九合一复合定制强化营养油180g每瓶,原味 〔按卡补：180g/瓶（使用卡 P046）〕,320.00,https://huangsuning.yuanchu.cloud/goods/41,https://elv.wang/pages/product/detail?id=39&shopid=35IZ,41,39,P046、P047,名称匹配，待SKU复核
+P047,九合一复合定制强化营养油（柠檬香精味）,九合一复合定制强化营养油180g每瓶,柠檬香精 〔按卡补：180g/瓶（使用卡 P047）〕,320.00,https://huangsuning.yuanchu.cloud/goods/41,https://elv.wang/pages/product/detail?id=39&shopid=35IZ,41,39,P046、P047,名称匹配，待SKU复核
+P048,褪黑素甘氨酸复合定制营养素,甜梦静息定制强化营养素,褪黑素甘氨酸复合定制营养素 〔按卡补：6g/条 × 60条/袋（使用卡 P048）〕,50.00,https://huangsuning.yuanchu.cloud/goods/34,https://elv.wang/pages/product/detail?id=41&shopid=35IZ,34,41,P018、P019、P035、P036、P048,名称匹配，待SKU复核
+P049,维生素K2（MK-4）5% 稀释粉,k2mk4mk7,mk4 5% 100克,280.00,https://huangsuning.yuanchu.cloud/goods/37,https://elv.wang/pages/product/detail?id=86&shopid=35IZ,37,86,P049、P050,名称匹配，待SKU复核
+P050,维生素K2（MK-7）1% 稀释粉,k2mk4mk7,mk7 1%100克,350.00,https://huangsuning.yuanchu.cloud/goods/37,https://elv.wang/pages/product/detail?id=86&shopid=35IZ,37,86,P049、P050,名称匹配，待SKU复核
+P051,牛磺酸原料粉,牛磺酸500g1袋,〔推断〕500g/袋,55.00,https://huangsuning.yuanchu.cloud/goods/40,https://elv.wang/pages/product/detail?id=85&shopid=35IZ,40,85,P051,名称匹配，待SKU复核
+P052,VC钠（抗坏血酸钠）,vc钠抗坏血酸钠99.5%纯度500g1袋,〔推断〕500g/袋,80.00,https://huangsuning.yuanchu.cloud/goods/163,https://elv.wang/pages/product/detail?id=84&shopid=35IZ,163,84,P052,名称匹配，待SKU复核
+P053,抗坏血酸维生素C原料粉,抗坏血酸 维生素C VC 高纯度维c,500g,35.00,https://huangsuning.yuanchu.cloud/goods/29,https://elv.wang/pages/product/detail?id=83&shopid=35IZ,29,83,P053、P054,名称匹配，待SKU复核
+P054,维生素C代灌胶囊,抗坏血酸 维生素C VC 高纯度维c,0.88 克每粒胶囊260 粒代灌,75.00,https://huangsuning.yuanchu.cloud/goods/29,https://elv.wang/pages/product/detail?id=83&shopid=35IZ,29,83,P053、P054,名称匹配，待SKU复核
+P055,肌酸原料粉（一水肌酸）,肌酸500g1袋,〔推断〕500g/袋,60.00,https://huangsuning.yuanchu.cloud/goods/23,https://elv.wang/pages/product/detail?id=82&shopid=35IZ,23,82,P055,名称匹配，待SKU复核
+P056,L-谷氨酰胺原料粉,谷氨酰胺原料粉500g，高纯出口级,〔推断〕500g/袋,75.00,https://huangsuning.yuanchu.cloud/goods/35,https://elv.wang/pages/product/detail?id=81&shopid=35IZ,35,81,P056,名称匹配，待SKU复核
+P057,L-苏糖酸镁原料粉,200g每袋苏糖酸镁,〔推断〕200g/袋,150.00,https://huangsuning.yuanchu.cloud/goods/36,https://elv.wang/pages/product/detail?id=80&shopid=35IZ,36,80,P057,名称匹配，待SKU复核
+P058,高纯度无水甜菜碱（99.2%）,500g一袋高纯度无水甜菜碱，99.2%,〔推断〕500g/袋,80.00,https://huangsuning.yuanchu.cloud/goods/16,https://elv.wang/pages/product/detail?id=79&shopid=35IZ,16,79,P058,名称匹配，待SKU复核
+P059,生物素维生素B7（含量20%）,100g一袋生物素维生素b7 20%,〔推断〕100g/袋,100.00,https://huangsuning.yuanchu.cloud/goods/43,https://elv.wang/pages/product/detail?id=78&shopid=35IZ,43,78,P059,名称匹配，待SKU复核
+P060,烟酸（维生素B3）原料粉,100g一袋烟酸b3，出口级高纯原料粉,100g 粉,35.00,https://huangsuning.yuanchu.cloud/goods/10,https://elv.wang/pages/product/detail?id=77&shopid=35IZ,10,77,P060、P061,名称匹配，待SKU复核
+P061,烟酸（维生素B3）代灌胶囊,100g一袋烟酸b3，出口级高纯原料粉,120 粒 0.5 克每粒,40.00,https://huangsuning.yuanchu.cloud/goods/10,https://elv.wang/pages/product/detail?id=77&shopid=35IZ,10,77,P060、P061,名称匹配，待SKU复核
+P062,苯磷硫胺（B1衍生物）代灌胶囊,苯磷硫胺 B1衍生物 脂溶性B1 实验试剂,〔推断〕0.65g/粒 × 100粒/瓶（每瓶净重 65g）,120.00,https://huangsuning.yuanchu.cloud/goods/47,https://elv.wang/pages/product/detail?id=76&shopid=35IZ,47,76,P062,名称匹配，待SKU复核
+P063,柠檬酸钾纯原料粉,500g一袋 柠檬酸钾纯原料粉 出口级品质,〔推断〕500g/袋,30.00,https://huangsuning.yuanchu.cloud/goods/49,https://elv.wang/pages/product/detail?id=75&shopid=35IZ,49,75,P063,名称匹配，待SKU复核
+P064,左旋肉碱原料纯粉,左旋肉碱原料纯粉末100g装 出口级质量,〔推断〕100g/袋,60.00,https://huangsuning.yuanchu.cloud/goods/51,https://elv.wang/pages/product/detail?id=74&shopid=35IZ,51,74,P064,名称匹配，待SKU复核
+P065,甘氨酸镁原料粉,500g一袋 甘氨酸镁500g 出口级 高纯原料粉,〔推断〕500g/袋,60.00,https://huangsuning.yuanchu.cloud/goods/9288995,https://elv.wang/pages/product/detail?id=99&shopid=35IZ,9288995,99,P065,待确认：旧商品页并入新综合页
+P066,甘氨酸食品级原料粉（500g 袋装）,甘氨酸食品级原料粉,甘氨酸食品级原料粉 500g/袋x 1袋,40.00,https://huangsuning.yuanchu.cloud/goods/53,https://elv.wang/pages/product/detail?id=72&shopid=35IZ,53,72,P066、P067,名称匹配，待SKU复核
+P067,甘氨酸食品级原料粉（10g/条 ×30条 袋装）,甘氨酸食品级原料粉,甘氨酸食品级原料粉 10g/条x30条/袋x 1袋,35.00,https://huangsuning.yuanchu.cloud/goods/53,https://elv.wang/pages/product/detail?id=72&shopid=35IZ,53,72,P066、P067,名称匹配，待SKU复核
+P068,甜菜碱盐酸盐原料,甜菜碱盐酸盐 盐酸甜菜碱,盐酸甜菜碱原料500g/袋x1袋,80.00,https://huangsuning.yuanchu.cloud/goods/9288984,https://elv.wang/pages/product/detail?id=92&shopid=35IZ,9288984,92,P068、P069,名称匹配，待SKU复核
+P069,甜菜碱盐酸盐代灌胶囊,甜菜碱盐酸盐 盐酸甜菜碱,盐酸甜菜碱代灌胶囊0.5g/粒x120粒/瓶x1瓶,45.00,https://huangsuning.yuanchu.cloud/goods/9288984,https://elv.wang/pages/product/detail?id=92&shopid=35IZ,9288984,92,P068、P069,名称匹配，待SKU复核
+P070,N-乙酰半胱氨酸（NAC）原料粉,NAC N-乙酰半胱氨酸出口级原粉科研原料谷胱甘肽前体,NAC N-乙酰半胱胺酸出口级原粉 500g/袋x 1袋,155.00,https://huangsuning.yuanchu.cloud/goods/56,https://elv.wang/pages/product/detail?id=71&shopid=35IZ,56,71,P070、P071,名称匹配，待SKU复核
+P071,N-乙酰半胱氨酸肠溶胶囊,NAC N-乙酰半胱氨酸出口级原粉科研原料谷胱甘肽前体,乙酰半胱胺酸代灌肠溶胶囊 0.55g/粒x100粒/瓶x 1瓶,80.00,https://huangsuning.yuanchu.cloud/goods/56,https://elv.wang/pages/product/detail?id=71&shopid=35IZ,56,71,P070、P071,名称匹配，待SKU复核
+P072,辅酶Q10原料粉（99%脂溶）,辅酶Q10，99%脂溶辅酶Q10,辅酶Q10，99%脂溶辅酶Q10 50g/袋x 1袋,220.00,https://huangsuning.yuanchu.cloud/goods/59,https://elv.wang/pages/product/detail?id=70&shopid=35IZ,59,70,P072、P073,名称匹配，待SKU复核
+P073,辅酶Q10代灌胶囊（99%脂溶）,辅酶Q10，99%脂溶辅酶Q10,辅酶Q10，99%脂溶辅酶Q10 0.33g/粒x100粒/瓶x 1瓶,128.00,https://huangsuning.yuanchu.cloud/goods/59,https://elv.wang/pages/product/detail?id=70&shopid=35IZ,59,70,P072、P073,名称匹配，待SKU复核
+P074,R右旋硫辛酸钠盐99%代灌胶囊,R右旋硫辛酸钠盐 99%120 粒代灌胶囊,〔推断〕330mg/粒 × 120粒/瓶（净重 39g）,220.00,https://huangsuning.yuanchu.cloud/goods/61,https://elv.wang/pages/product/detail?id=69&shopid=35IZ,61,69,P074,名称匹配，待SKU复核
+P075,肌醇99%原料粉,肌醇99% 500g,〔推断〕500g/袋,80.00,https://huangsuning.yuanchu.cloud/goods/48,https://elv.wang/pages/product/detail?id=68&shopid=35IZ,48,68,P075,名称匹配，待SKU复核
+P076,硬脂酸98%纯度,500g硬脂酸98%纯度,〔推断〕500g/袋,95.00,https://huangsuning.yuanchu.cloud/goods/42,https://elv.wang/pages/product/detail?id=67&shopid=35IZ,42,67,P076,名称匹配，待SKU复核
+P077,MCT油（C8/C10混合型·中链甘油三酯）,480g mct油,mct油 480g/瓶x 1瓶,90.00,https://huangsuning.yuanchu.cloud/goods/44,https://elv.wang/pages/product/detail?id=98&shopid=35IZ,44,98,P077、P078,名称匹配，待SKU复核
+P078,MCT油（纯C8型·中链甘油三酯）,480g mct油,mct油 480g/瓶x 1瓶,90.00,https://huangsuning.yuanchu.cloud/goods/44,https://elv.wang/pages/product/detail?id=98&shopid=35IZ,44,98,P077、P078,名称匹配，待SKU复核
+P080,复配肌肽锌代灌胶囊（纯肌肽锌10% + 谷氨酰胺90%）,锌,复合肌肽锌代灌胶囊 0.65g/粒 x 100粒/瓶 x1瓶(锌元素14.3mg/粒),68.00,https://huangsuning.yuanchu.cloud/goods/20,https://elv.wang/pages/product/detail?id=50&shopid=35IZ,20,50,P080、P081、P082、P114,名称匹配，待SKU复核
+P081,复配肌肽锌粉剂（10g肌肽锌+90g谷氨酰胺）,锌,十克肌肽锌90克谷氨酰胺 100g/袋 x1袋(锌元素22mg/克),68.00,https://huangsuning.yuanchu.cloud/goods/20,https://elv.wang/pages/product/detail?id=50&shopid=35IZ,20,50,P080、P081、P082、P114,名称匹配，待SKU复核
+P082,纯肌肽锌原料粉（Zinc Carnosine）,锌,纯肌肽锌 10g/袋 x1袋(锌元素220mg/克),50.00,https://huangsuning.yuanchu.cloud/goods/20,https://elv.wang/pages/product/detail?id=50&shopid=35IZ,20,50,P080、P081、P082、P114,名称匹配，待SKU复核
+P083,进口英国白番茄浓缩粉（TOMESORAL - WHITE Soluble）,进口英国白番茄浓缩粉50g,〔推断〕50g/袋,200.00,https://huangsuning.yuanchu.cloud/goods/46,https://elv.wang/pages/product/detail?id=65&shopid=35IZ,46,65,P083,名称匹配，待SKU复核
+P084,麦角硫因99.7%,麦角硫因99.7% 10克,〔推断〕10g/袋（配 0.1g 量勺）,150.00,https://huangsuning.yuanchu.cloud/goods/50,https://elv.wang/pages/product/detail?id=64&shopid=35IZ,50,64,P084,名称匹配，待SKU复核
+P086,增强复合阿洛酮糖（10g/条）,增强复合阿洛酮糖300g一袋,增强复合阿洛酮糖 10g/条x30条/袋 x1 袋,40.00,https://huangsuning.yuanchu.cloud/goods/38,https://elv.wang/pages/product/detail?id=63&shopid=35IZ,38,63,P086、P087,名称匹配，待SKU复核
+P087,阿洛酮糖（纯度99%）,增强复合阿洛酮糖300g一袋,阿洛酮糖纯度99% 700g/袋 x1 袋,65.00,https://huangsuning.yuanchu.cloud/goods/38,https://elv.wang/pages/product/detail?id=63&shopid=35IZ,38,63,P086、P087,名称匹配，待SKU复核
+P088,定制S-乙酰-L-谷胱甘肽原料粉,乙酰谷胱甘肽,定制S-乙酰-L-谷胱甘肽原料粉 50g/袋 x1 袋,288.00,https://huangsuning.yuanchu.cloud/goods/11,https://elv.wang/pages/product/detail?id=62&shopid=35IZ,11,62,P088、P089,名称匹配，待SKU复核
+P089,定制S-乙酰-L-谷胱甘肽代灌胶囊,乙酰谷胱甘肽,定制S-乙酰-L-谷胱甘肽代灌胶囊 0.55g/粒 x 100粒/瓶 x1 瓶,350.00,https://huangsuning.yuanchu.cloud/goods/11,https://elv.wang/pages/product/detail?id=62&shopid=35IZ,11,62,P088、P089,名称匹配，待SKU复核
+P090,定制微量元素营养素粉剂（成分更新版）,微量元素,定制微量元素原料粉 50g/袋 x1 袋,100.00,https://huangsuning.yuanchu.cloud/goods/57,https://elv.wang/pages/product/detail?id=61&shopid=35IZ,57,61,P090、P091,名称匹配，待SKU复核
+P091,定制微量元素营养素代灌胶囊（成分更新版）,微量元素,定制微量元素代灌胶囊 0.9g/粒 x 100粒/瓶 x1 瓶,220.00,https://huangsuning.yuanchu.cloud/goods/57,https://elv.wang/pages/product/detail?id=61&shopid=35IZ,57,61,P090、P091,名称匹配，待SKU复核
+P092,MCT粉 C8-95%,mct粉 c8-95 500g散装一袋,〔推断〕500g/袋,100.00,https://huangsuning.yuanchu.cloud/goods/60,https://elv.wang/pages/product/detail?id=60&shopid=35IZ,60,60,P092,名称匹配，待SKU复核
+P093,茶氨酸原料粉,茶氨酸100g,〔推断〕100g/袋,44.00,https://huangsuning.yuanchu.cloud/goods/52,https://elv.wang/pages/product/detail?id=59&shopid=35IZ,52,59,P093,名称匹配，待SKU复核
+P094,柠檬酸钙98%原料粉,柠檬酸钙98% 100g,柠檬酸钙 100g/袋,10.00,https://huangsuning.yuanchu.cloud/goods/54,https://elv.wang/pages/product/detail?id=58&shopid=35IZ,54,58,P094、P095,名称匹配，待SKU复核
+P095,柠檬酸钙代灌胶囊,柠檬酸钙98% 100g,柠檬酸钙 650mg/粒 x 260粒/瓶x1瓶,80.00,https://huangsuning.yuanchu.cloud/goods/54,https://elv.wang/pages/product/detail?id=58&shopid=35IZ,54,58,P094、P095,名称匹配，待SKU复核
+P096,柠檬酸镁原料（99%含量）,柠檬酸镁原料99%含量 500g一袋,〔推断〕500g/袋（99% 含量）,50.00,https://huangsuning.yuanchu.cloud/goods/166,https://elv.wang/pages/product/detail?id=94&shopid=35IZ,166,94,P096,名称匹配，待SKU复核
+P097,三丁酸甘油酯（200g/瓶）,三丁酸甘油酯200 克一瓶,〔推断〕200g/瓶,45.00,https://huangsuning.yuanchu.cloud/goods/30,https://elv.wang/pages/product/detail?id=95&shopid=35IZ,30,95,P097,名称匹配，待SKU复核
+P098,复合葵花卵磷脂（含CMC）,复合葵花卵磷脂,复合葵花卵磷脂(含cmc) 500g/袋,108.00,https://huangsuning.yuanchu.cloud/goods/32,https://elv.wang/pages/product/detail?id=57&shopid=35IZ,32,57,P098、P099,名称匹配，待SKU复核
+P099,复合葵花卵磷脂（无CMC）,复合葵花卵磷脂,复合葵花卵磷脂(无CMC) 250g/袋,60.00,https://huangsuning.yuanchu.cloud/goods/32,https://elv.wang/pages/product/detail?id=57&shopid=35IZ,32,57,P098、P099,名称匹配，待SKU复核
+P100,乙酰左旋肉碱盐酸盐99.9%,乙酰左旋肉碱盐酸盐99.9%100g袋,〔推断〕100g/袋,75.00,https://huangsuning.yuanchu.cloud/goods/21,https://elv.wang/pages/product/detail?id=56&shopid=35IZ,21,56,P100,名称匹配，待SKU复核
+P101,三丁酸甘油酯虾青素软胶囊,三丁酸甘油酯虾青素软胶囊,0.7g/粒X120粒/瓶x1瓶,90.00,https://huangsuning.yuanchu.cloud/goods/9288988,https://elv.wang/pages/product/detail?id=88&shopid=35IZ,9288988,88,P101,名称匹配，待SKU复核
+P101,三丁酸甘油酯虾青素软胶囊,三丁酸甘油酯虾青素软胶囊,0.7g/粒X120粒/瓶x3瓶,240.00,https://huangsuning.yuanchu.cloud/goods/9288988,https://elv.wang/pages/product/detail?id=88&shopid=35IZ,9288988,88,P101,名称匹配，待SKU复核
+P101,三丁酸甘油酯虾青素软胶囊,三丁酸甘油酯虾青素软胶囊,0.7g/粒X120粒/瓶x5瓶,380.00,https://huangsuning.yuanchu.cloud/goods/9288988,https://elv.wang/pages/product/detail?id=88&shopid=35IZ,9288988,88,P101,名称匹配，待SKU复核
+P103,透明质酸钠（10-20-30-40-60万Da）食品级·5规格混合,透明质酸钠 10-20-30-40-60万单位食品级,100g/袋（10/20/30/40/60 万 Da 五规格等量混合）,200.00,https://huangsuning.yuanchu.cloud/goods/9288991,https://elv.wang/pages/product/detail?id=102&shopid=35IZ,9288991,102,P103、P130,名称匹配，待SKU复核
+P106,水溶锌代灌胶囊（漱口套装，含两种组分胶囊）,水溶锌代灌胶囊,〔推断〕一水柠檬酸 0.6g/粒×25粒 ＋ 甘氨酸锌 0.6g/粒×50粒,63.00,https://huangsuning.yuanchu.cloud/goods/64,https://elv.wang/pages/product/detail?id=52&shopid=35IZ,64,52,P106,名称匹配，待SKU复核
+P107,五重镁代灌胶囊（五重镁复合胶囊）,五重镁代灌胶囊,〔推断〕0.65g/粒 × 100粒/瓶,80.00,https://huangsuning.yuanchu.cloud/goods/65,https://elv.wang/pages/product/detail?id=51&shopid=35IZ,65,51,P107,名称匹配，待SKU复核
+P108,A版基础全营养素代灌胶囊（202604版）,基础全营养素定制粉,A版基础全营养素代灌胶囊 0.7g/粒 x 260粒/瓶 x 1瓶,99.00,https://huangsuning.yuanchu.cloud/goods/156,https://elv.wang/pages/product/detail?id=30&shopid=35IZ,156,30,P005、P108、P109、P111、P128、P129,名称匹配，待SKU复核
+P108,A版基础全营养素代灌胶囊（202604版）,基础全营养素定制粉,A版基础全营养素代灌胶囊 0.7g/粒 x 260粒/瓶 x 2瓶,190.00,https://huangsuning.yuanchu.cloud/goods/156,https://elv.wang/pages/product/detail?id=30&shopid=35IZ,156,30,P005、P108、P109、P111、P128、P129,名称匹配，待SKU复核
+P109,A版基础全营养素定制粉（202604版·条装）,基础全营养素定制粉,A版基础全营养素定制粉15g/条x 30条/袋 x 1袋,173.00,https://huangsuning.yuanchu.cloud/goods/156,https://elv.wang/pages/product/detail?id=30&shopid=35IZ,156,30,P005、P108、P109、P111、P128、P129,名称匹配，待SKU复核
+P111,B版基础全营养素定制粉（202607版·去B族）,基础全营养素定制粉,B版基础全营养素定制粉(无B族)15g/条x 30条/袋 x 1袋,173.00,https://huangsuning.yuanchu.cloud/goods/156,https://elv.wang/pages/product/detail?id=30&shopid=35IZ,156,30,P005、P108、P109、P111、P128、P129,名称匹配，待SKU复核
+P113,维生素B2核黄素原料粉,200g一袋 维生素b2 核黄素 出口食品级原料粉,〔推断〕200g/袋,120.00,https://huangsuning.yuanchu.cloud/goods/18,https://elv.wang/pages/product/detail?id=96&shopid=35IZ,18,96,P113,名称匹配，待SKU复核
+P114,吡啶甲酸锌代灌胶囊（Zinc Picolinate）,锌,砒啶甲酸锌代灌胶囊 90mg/粒 x 100粒/瓶 x1瓶(锌元素18mg/粒),70.00,https://huangsuning.yuanchu.cloud/goods/20,https://elv.wang/pages/product/detail?id=50&shopid=35IZ,20,50,P080、P081、P082、P114,名称匹配，待SKU复核
+P115,复合活性B2代灌胶囊,复合活性b2代灌胶囊,〔推断〕0.4g/粒 × 100粒/瓶,75.00,https://huangsuning.yuanchu.cloud/goods/74,https://elv.wang/pages/product/detail?id=48&shopid=35IZ,74,48,P115,名称匹配，待SKU复核
+P116,L-肌肽代灌胶囊,肌肽代灌胶囊,0.6g/粒 × 100粒/瓶 × 1瓶,145.00,https://huangsuning.yuanchu.cloud/goods/9288992,https://elv.wang/pages/product/detail?id=101&shopid=35IZ,9288992,101,P116、P131、P132,名称匹配，需按SKU复核
+P117,复合岩藻多糖定制代灌胶囊,复合岩藻多糖定制代灌胶囊,〔推断〕0.65g/粒 × 260粒/瓶,188.00,https://huangsuning.yuanchu.cloud/goods/157,https://elv.wang/pages/product/detail?id=33&shopid=35IZ,157,33,P117,名称匹配，待SKU复核
+P118,定制5-HTP色氨酸复方代灌胶囊,5-htp色氨酸代灌胶囊,〔推断〕0.42g/粒 × 100粒/瓶,80.00,https://huangsuning.yuanchu.cloud/goods/158,https://elv.wang/pages/product/detail?id=46&shopid=35IZ,158,46,P118,名称匹配，待SKU复核
+P119,食用海盐代灌胶囊,食用盐海盐代灌胶囊,〔推断〕1.1g/粒 × 260粒/瓶,30.00,https://huangsuning.yuanchu.cloud/goods/155,https://elv.wang/pages/product/detail?id=45&shopid=35IZ,155,45,P119,名称匹配，待SKU复核
+P120,安琪酵母蛋白粉90%,安琪酵母•酵母蛋白粉90%,酵母蛋白粉90% 500g/袋 x1袋,66.00,https://huangsuning.yuanchu.cloud/goods/161,https://elv.wang/pages/product/detail?id=44&shopid=35IZ,161,44,P120,名称匹配，待SKU复核
+P120,安琪酵母蛋白粉90%,安琪酵母•酵母蛋白粉90%,酵母蛋白粉90% 15g/条x30条/袋 x1袋,75.00,https://huangsuning.yuanchu.cloud/goods/161,https://elv.wang/pages/product/detail?id=44&shopid=35IZ,161,44,P120,名称匹配，待SKU复核
+P121,化脂消肉酶代灌胶囊（脂肪酶）,化脂消肉酶代灌胶囊,〔推断〕120粒/瓶,79.00,https://huangsuning.yuanchu.cloud/goods/9288981,https://elv.wang/pages/product/detail?id=93&shopid=35IZ,9288981,93,P121,名称匹配，待SKU复核
+P122,雌马酚复合代灌胶囊,雌马酚复合代灌胶囊,〔推断〕0.5g/粒 × 60粒/瓶,156.00,https://huangsuning.yuanchu.cloud/goods/9288986,https://elv.wang/pages/product/detail?id=90&shopid=35IZ,9288986,90,P122,名称匹配，待SKU复核
+P123,DIM葡萄糖二酸钙复合代灌胶囊,DIM葡萄糖二酸钙复合代灌胶囊,〔推断〕0.4g/粒 × 120粒/瓶,110.00,https://huangsuning.yuanchu.cloud/goods/9288987,https://elv.wang/pages/product/detail?id=89&shopid=35IZ,9288987,89,P123,名称匹配，待SKU复核
+P124,定制PS燕窝酸代灌胶囊,定制PS燕窝酸代灌胶囊,〔推断〕0.6g/粒 × 100粒/瓶,210.00,https://huangsuning.yuanchu.cloud/goods/9288989,https://elv.wang/pages/product/detail?id=87&shopid=35IZ,9288989,87,P124,名称匹配，待SKU复核
+P125,南非醉茄代灌胶囊,南非醉茄代灌胶囊0.6克一粒100粒一瓶,〔推断〕0.6g/粒 × 100粒/瓶,155.00,https://huangsuning.yuanchu.cloud/goods/9288985,https://elv.wang/pages/product/detail?id=91&shopid=35IZ,9288985,91,P125,名称匹配，待SKU复核
+P126,四合一油180g（原味）,三合一油四合一油,四合一(柠檬味) 〔商城当前SKU；P126原味沿用〕,205.00,https://huangsuning.yuanchu.cloud/goods/68,https://elv.wang/pages/product/detail?id=40&shopid=35IZ,68,40,P015、P016、P017、P126,名称匹配，待SKU复核
+P127,MSM 定制代灌胶囊,MSM定制代灌胶囊,规格 1 〔商品页显示：0.7g/粒 x 100粒/瓶 x 1瓶〕,55.00,https://huangsuning.yuanchu.cloud/goods/9288990,https://elv.wang/pages/product/detail?id=103&shopid=35IZ,9288990,103,P127,名称匹配，待SKU复核
+P128,活性B族胶囊（0922版）,基础全营养素定制粉,活性B族全套原料代灌胶囊(含烟酸) 0.43g/粒x60粒/瓶x1瓶,65.00,https://huangsuning.yuanchu.cloud/goods/156,https://elv.wang/pages/product/detail?id=30&shopid=35IZ,156,30,P005、P108、P109、P111、P128、P129,名称匹配，待SKU复核
+P129,活性B族胶囊（1109新版）,基础全营养素定制粉,活性B族全套原料代灌胶囊(含烟酸) 0.43g/粒x60粒/瓶x1瓶,65.00,https://huangsuning.yuanchu.cloud/goods/156,https://elv.wang/pages/product/detail?id=30&shopid=35IZ,156,30,P005、P108、P109、P111、P128、P129,名称匹配，待SKU复核
+P130,透明质酸钠代灌胶囊（10-20-30-40-60万Da·5规格混合）,透明质酸钠 10-20-30-40-60万单位食品级,透明质酸钠 0.45g/粒 × 100粒/瓶 × 1瓶,135.00,https://huangsuning.yuanchu.cloud/goods/9288991,https://elv.wang/pages/product/detail?id=102&shopid=35IZ,9288991,102,P103、P130,名称匹配，待SKU复核
+P131,L-肌肽原料粉,肌肽代灌胶囊_肌肽原料粉_肌肽丙氨酸定制代灌胶囊,肌肽原料粉 100g/袋,180.00,https://huangsuning.yuanchu.cloud/goods/9288992,https://elv.wang/pages/product/detail?id=101&shopid=35IZ,9288992,101,P116、P131、P132,名称匹配，需按SKU复核
+P132,L-肌肽丙氨酸定制代灌胶囊,肌肽代灌胶囊_肌肽原料粉_肌肽丙氨酸定制代灌胶囊,肌肽丙氨酸定制代灌胶囊：0.55g/粒 × 100粒/瓶 × 1瓶,145.00,https://huangsuning.yuanchu.cloud/goods/9288992,https://elv.wang/pages/product/detail?id=101&shopid=35IZ,9288992,101,P116、P131、P132,名称匹配，需按SKU复核
+P133,甘氨酸镁（无味）原料粉,甘氨酸镁(无味) 500g 高纯原料粉,500g/袋,60.00,https://huangsuning.yuanchu.cloud/goods/9288997,https://elv.wang/pages/product/detail?id=99&shopid=35IZ,9288997,99,P133、P134,名称匹配，需按SKU复核
+P134,无味甘氨酸镁复合粉,甘氨酸镁(无味) _无味甘氨酸镁复合粉,7g/条 × 30条/袋（210g/袋）,,https://huangsuning.yuanchu.cloud/goods/9288997,https://elv.wang/pages/product/detail?id=99&shopid=35IZ,9288997,99,P133、P134,名称匹配，需按SKU复核
